@@ -17,7 +17,7 @@ It is easier to install matplotlib in windows using the binary installer. You ca
 
 pandas should install ok with the pip installer. In windows pip.exe is located under C:\Python34\Scripts.
 
-Note that there is an [MSI installer](https://github.com/dmnfarrell/pandastable/) for the DataExplore application if that's all you need.
+Note that there is an [MSI installer](http://dmnfarrell.github.io/pandastable/) for the DataExplore application if that's all you need.
 
 Note that the Python pydata stack can also be installed at once using [miniconda](http://conda.pydata.org/miniconda.html). This includes a version of Python itself.
 
@@ -28,4 +28,4 @@ If using macports:
    sudo port install py34-pip
    sudo pip-3.4 install matplotlib numpy pandas
 
-See [here](http://penandpants.com/2012/02/24/install-python/) for more detail.
+For using homebrew see [here](http://penandpants.com/2012/02/24/install-python/).
