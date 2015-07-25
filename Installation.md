@@ -2,18 +2,18 @@ On all operating systems installations of Python should include the pip tool. Th
 
     pip3 install pandastable
 
-However this might not work well because of matplotlib issues. Advice for each OS is given below:
+However this might not work well because matplotlib has library dependencies that users might find confusing. Advice for each OS is given below:
 
 ## Linux
-For is usually easier to first install matplotlib and numpy using the package manager. For example in Ubuntu you can issue the command:
+For is usually easier to first install matplotlib and numpy using the package manager. For example in Ubuntu/Debian based distributions you can issue the command:
 
-    sudo apt-get install python3-matplotlib python3-numpy python3-pandas
+    sudo apt-get install python3-matplotlib python3-numpy python3-pandas 
 
 This assumes you are still using Python-2.x as the default python install so version 3 must be specified. Then run the pip command above.
 
 ## Windows
 
-It is easier to install matplotlib in windows using the binary installer. You can download this [here](http://matplotlib.org/downloads.html). Pick the appropriate version for your system but use the python 3.4 file e.g. 'matplotlib-1.4.3.win32-py3.4.exe'
+It is much easier to install matplotlib in windows using the binary installer rather than using pip. You can download this [here](http://matplotlib.org/downloads.html). Pick the appropriate version for your system but use the python 3.4 file e.g. 'matplotlib-1.4.3.win32-py3.4.exe'
 
 pandas should install ok with the pip installer. In windows pip.exe is located under C:\Python34\Scripts.
 
