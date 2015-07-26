@@ -9,7 +9,7 @@ For is usually easier to first install matplotlib and numpy using the package ma
 
     sudo apt-get install python3-matplotlib python3-numpy python3-pandas 
 
-This assumes you are still using Python-2.x as the default python install so version 3 must be specified. Then run the pip command above.
+This assumes you are still using Python-2.x as the default python install so version 3 must be specified. Then run the pip command above. Note that on some distros if the repository pandas version is too old pip will install a newer version.
 
 ## Windows
 
@@ -29,3 +29,15 @@ If using macports:
    sudo pip-3.4 install matplotlib numpy pandas
 
 For using homebrew see [here](http://penandpants.com/2012/02/24/install-python/).
+
+##Using the source distribution file
+
+You can download the latest tar.gz file [here](https://github.com/dmnfarrell/pandastable/releases/latest/) and do the following:
+
+```
+tar -xzvf pandastable.version.tar.gz
+cd pandastable
+sudo python3 setup.py install 
+```
+
+Note that you still need to have installed the dependencies as above.
