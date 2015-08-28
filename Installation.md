@@ -1,10 +1,20 @@
-**Note for windows users:** there is an [MSI installer](http://dmnfarrell.github.io/pandastable/) for the DataExplore application if all you need is this software. This is recommended for anyone not using the library directly as a widget.
+**Note for windows users:** there is an [MSI installer](http://dmnfarrell.github.io/pandastable/) for the DataExplore application if all you need is this software. This is recommended for anyone using windows not using the library directly as a widget.
 
 On all operating systems installations of Python should include the pip tool. This means a simple call as follows should install all dependencies:
 
     pip3 install pandastable
 
 However this might not work well because matplotlib has library dependencies that users might find confusing. Advice for each OS is given below.
+
+### Dependencies
+* numpy
+* pandas
+* matplotlib
+* numexpr
+
+### Optional dependencies
+* statsmodels
+* seaborn (requires scipy)
 
 ## Linux
 For linux systems it's usually easier to first install matplotlib and numpy using the package manager. (Using easy_install or pip will work but will require more packages such as python headers for compiling the extension). For example in Ubuntu/Debian based distributions you can issue the command:
