@@ -9,6 +9,6 @@ The following string methods are supported:
 * title, convert to TitleCase
 * swapcase
 * len, length of string
-* join, joins selected columns
+* concat, concatenate strings in first two cols with given separator
 * slice, slice string by start/end indexes
 * replace
