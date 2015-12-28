@@ -1,10 +1,10 @@
 **Note for windows users:** there is an [MSI installer](http://dmnfarrell.github.io/pandastable/) for the DataExplore application if all you need is this software. This is recommended for anyone using windows not using the library directly as a widget.
 
-On all operating systems installations of Python should include the pip tool. This means a simple call as follows should install all dependencies:
+On all operating systems installations of Python should include the pip tool. If not use your distributions package manager to install pip first. This means a simple call as follows should install all dependencies:
 
     pip3 install pandastable
 
-However this might not work well because matplotlib has library dependencies that users might find confusing. Advice for each OS is given below.
+This might not work well in some cases because matplotlib has library dependencies that users might find confusing. Though it works ok on recent versions of Ubuntu. Advice for each OS is given below.
 
 ### Dependencies
 * numpy
