@@ -4,14 +4,16 @@ This plugin uses the ipython library to provide an embedded console in DataExplo
 
 Open the plugin from the plugin menu. A console frame will appear below the table. Here you can call any Python commands and some shell commands provided in ipython. The table dataframe can be manipulated using python code and then redrawn to update the gui. 
 
-The current table is accessed using the variable name 'table'. The current table data structure (the dataframe) is initially assigned to the variable 'df' for convenience. pandas and numpy are imported as pd and np.
+The current table is accessed using the variable name 'table'. The current table data structure (the dataframe) is initially assigned to the variable 'df' for convenience. You will have to assign the variable table.model.df to alter the table frame. pandas and numpy are imported as pd and np.
 
 ##Example
 
 __Transpose the current table and update:__
 
+```
 table.model.df = df.T
 table.redraw()
+```
 
 ##References
 
