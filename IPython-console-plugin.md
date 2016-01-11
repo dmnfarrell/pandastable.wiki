@@ -9,11 +9,11 @@ To install:
 
 ## Usage
 
-Open the plugin from the plugin menu. A console frame will appear below the table. Here you can call any Python commands and some shell commands provided in ipython. The table dataframe can be manipulated using python code and then redrawn to update the gui. 
+Open the plugin from the plugin menu. A console frame will appear below the table. Here you can call any Python commands and some shell commands provided in ipython. The table dataframe can be manipulated using python code and then redrawn to update the table. 
 
-The current table is accessed using the variable name 'table'. The current table data structure (the dataframe) is initially assigned to the variable 'df' for convenience. You will have to assign the variable table.model.df to alter the table frame. pandas and numpy are imported as pd and np.
+The current table is accessed using the variable name 'table'. The current table data structure (the pandas DataFrame) is initially assigned to the variable 'df' for convenience. You will have to assign the variable `table.model.df` to alter the table frame. pandas and numpy are imported as pd and np. pandastable is imported as pt.
 
-##Example
+##Examples
 
 __Transpose the current table and update:__
 
@@ -22,7 +22,22 @@ table.model.df = df.T
 table.redraw()
 ```
 
+__Join the main and child table together:__
+
+```
+df1 = table.model.df 
+df2 = table.child.model.df
+table.model.df = pd.concat([df1,df2])
+table.redraw()
+```
+
+__Create a table model from a dataframe and update the current table with it:__
+```
+df = pd.DataFrame(pd.Series(np.arange(20),name='x'))
+model = pt.TableModel(df)
+table.updateModel(model) #redraws table also
+```
+
 ##References
 
 https://ipython.org/ipython-doc/3/interactive/tutorial.html
-
