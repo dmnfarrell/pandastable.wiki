@@ -1,8 +1,8 @@
-This plugin uses the ipython library to provide an embedded console in DataExplore. It is not a feature of the pandastable widget. Note that some features are not yet present such as tab completion.
+This plugin uses the IPython library to provide an embedded console in DataExplore. It is not a feature of the pandastable widget.
 
 ##Requirements
 
-Requires that ipython is present. This is not a default dependency so the plugin won't appear if you haven't installed ipython. With the windows binary ipython should be provided.
+Requires that ipython is present. This is not a default dependency so the plugin won't appear if you haven't installed ipython. With the windows binary ipython is provided.
 To install:
 
 ```pip3 install ipython```
