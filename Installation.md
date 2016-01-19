@@ -33,10 +33,12 @@ Note that the Python pydata stack can also be installed at once using [miniconda
 
 ## Mac OSX (not tested yet)
 
+There are multiple packaged installers for scientific Python, the best of which is probably anaconda. Miniconda is a smaller version if you don't want all the packages. To use it download and run the Mac OS X installer from http://conda.pydata.org/miniconda.html. The installer will automatically configure your system to use the Anaconda Python. 
+
 If using macports:
 
    sudo port install py34-pip
-   sudo pip-3.4 install matplotlib numpy pandas
+   sudo pip-3.4 install matplotlib numpy pandas numexpr
 
 For using homebrew see [here](http://penandpants.com/2012/02/24/install-python/).
 
