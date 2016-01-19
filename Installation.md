@@ -33,7 +33,9 @@ Note that the Python pydata stack can also be installed at once using [miniconda
 
 ## Mac OSX (not tested yet)
 
-There are multiple packaged installers for scientific Python, the best of which is probably anaconda. Miniconda is a smaller version if you don't want all the packages. To use it download and run the Mac OS X installer from http://conda.pydata.org/miniconda.html. The installer will automatically configure your system to use the Anaconda Python. 
+There are multiple packaged installers for scientific Python, the best of which is probably anaconda. Miniconda is a smaller version if you don't want all the packages. To use it download and run the Mac OS X installer from http://conda.pydata.org/miniconda.html. The installer will automatically configure your system to use the Anaconda Python. You can then install the package using:
+
+`conda install -c https://conda.anaconda.org/dmnfarrell pandastable`
 
 If using macports:
 
