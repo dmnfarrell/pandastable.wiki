@@ -1,8 +1,8 @@
 **Note for windows users:** there is an [MSI installer](http://dmnfarrell.github.io/pandastable/) for the DataExplore application if all you need is this software. This is recommended for anyone using windows not using the library directly as a widget.
 
-On all operating systems installations of Python should include the pip tool. If not use your distributions package manager to install pip first. This means a simple call as follows should install all dependencies:
+On all operating systems installations of Python should include the pip tool. If not use your distributions package manager to install pip first. Then a simple call as follows should install all dependencies:
 
-    pip3 install pandastable
+    pip install pandastable
 
 This might not work well in some cases because matplotlib has library dependencies that users might find confusing. Though it works ok on recent versions of Ubuntu. Advice for each OS is given below.
 
@@ -19,15 +19,23 @@ This might not work well in some cases because matplotlib has library dependenci
 ## Linux
 For linux systems it's usually easier to first install matplotlib and numpy using the package manager. (Using easy_install or pip will work but will require more packages such as python headers for compiling the extension). For example in Ubuntu/Debian based distributions you can issue the command:
 
-    sudo apt-get install python3-matplotlib python3-numpy python3-pandas 
+    sudo apt-get install python3-matplotlib python3-numpy
 
-This assumes you are still using Python-2.x as the default python install so version 3 must be specified. Then run the pip command above. Note that on some distros the repository pandas version might be too old and pip will then install a newer version.
+You should install pandas with pip as it will provide the most recent version. 
+
+_For python 3 installs_
+
+You need to use the command pip3 instead if python 2 is also on your system, like in Ubuntu. 
+
+_For python 2 ONLY_
+
+You will also need the future and pyttk packages. Run `pip install pyttk future` to install them. Python 2.6 has NOT been tested and probably won't work.
 
 ## Windows
 
 It is much easier to install matplotlib in windows using the binary installer rather than using pip. You can download this [here](http://matplotlib.org/downloads.html). Pick the appropriate version for your system but use the python 3.4 file e.g. 'matplotlib-1.4.3.win32-py3.4.exe'
 
-pandas should install ok with the pip installer. In windows pip.exe is located under C:\Python34\Scripts.
+pandas should install ok with the pip installer. In windows pip.exe is located under C:\Python34\Scripts. The future and pyttk packages are needed for python 2.7.
 
 Note that the Python pydata stack can also be installed at once using [miniconda](http://conda.pydata.org/miniconda.html). This includes a version of Python itself.
 
