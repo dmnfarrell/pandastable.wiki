@@ -4,7 +4,7 @@ On all operating systems installations of Python should include the pip tool. If
 
     pip install pandastable
 
-This might not work well in some cases because matplotlib has library dependencies that users might find confusing. Though it works ok on recent versions of Ubuntu. Advice for each OS is given below.
+This might not work well in some cases because matplotlib has library dependencies that users might find confusing. Though it should work ok on recent versions of Ubuntu. Advice for each OS is given below.
 
 ### Dependencies
 * numpy
@@ -17,15 +17,18 @@ This might not work well in some cases because matplotlib has library dependenci
 * seaborn (requires scipy)
 
 ## Linux
-For linux systems it's usually easier to first install matplotlib and numpy using the package manager. (Using easy_install or pip will work but will require more packages such as python headers for compiling the extension). For example in Ubuntu/Debian based distributions you can issue the command:
 
-    sudo apt-get install python3-matplotlib python3-numpy
+Using easy_install or pip should work well but for matplotlib will require more packages such as python headers for compiling the extension. You need the tk8.6-dev package to provide the tkagg backend.
 
-You should install pandas with pip as it will provide the most recent version. 
+Otherwise, to use the package manager in Ubuntu/Debian based distributions you can issue the command:
+
+    sudo apt-get install python-matplotlib python-numpy
+
+You should install pandas with pip as it will provide the most recent version. This will likely be done automatically anyway.
 
 _For python 3 installs_
 
-You need to use the command pip3 instead if python 2 is also on your system, like in Ubuntu. 
+You need to use the command pip3 instead if python 2 is also on your system, like in Ubuntu. When installing packages with apt you likely need to specify python 3. e.g. python3-numpy instead of python-numpy.
 
 _For python 2 ONLY_
 
