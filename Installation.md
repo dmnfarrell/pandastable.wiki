@@ -30,21 +30,21 @@ _For python 3 installs_
 
 You need to use the command pip3 instead if python 2 is also on your system, like in Ubuntu. When installing packages with apt you likely need to specify python 3. e.g. python3-numpy instead of python-numpy.
 
-_For python 2 ONLY_
+_For python 2.7 ONLY_
 
-You will also need the future and pyttk packages. Run `pip install pyttk future` to install them. Python 2.6 has NOT been tested and probably won't work.
+You will also need the future package. Run `pip install future` to install them. Python 2.6 has NOT been tested and probably won't work.
 
 ## Windows
 
-It is much easier to install matplotlib in windows using the binary installer rather than using pip. You can download this [here](http://matplotlib.org/downloads.html). Pick the appropriate version for your system but use the python 3.4 file e.g. 'matplotlib-1.4.3.win32-py3.4.exe'
+It is much easier to install matplotlib in windows using the binary installer rather than using pip. You can download this [here](http://matplotlib.org/downloads.html). Pick the appropriate file for your python version  e.g. 'matplotlib-1.4.3.win32-py3.4.exe' for python 3.4.
 
-pandas should install ok with the pip installer. In windows pip.exe is located under C:\Python34\Scripts. The future and pyttk packages are needed for python 2.7.
+pandas should install ok with the pip installer. In windows pip.exe is located under C:\Python34\Scripts. The future package is needed for python 2.7.
 
 Note that the Python pydata stack can also be installed at once using [miniconda](http://conda.pydata.org/miniconda.html). This includes a version of Python itself.
 
 ## Mac OSX (not tested yet)
 
-There are multiple packaged installers for scientific Python, the best of which is probably anaconda. Miniconda is a smaller version if you don't want all the packages. To use it download and run the Mac OS X installer from http://conda.pydata.org/miniconda.html. The installer will automatically configure your system to use the Anaconda Python. You can then install the package using:
+There are multiple packaged installers for scientific Python, the best of which is probably anaconda. Miniconda is a smaller version if you don't want all the packages. To use it download and run the Mac OS X installer from http://conda.pydata.org/miniconda.html. The installer will automatically configure your system to use the Anaconda Python. You can then use pip to install the package or you can use the conda package using:
 
 `conda install -c https://conda.anaconda.org/dmnfarrell pandastable`
 
