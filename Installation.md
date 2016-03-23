@@ -66,3 +66,7 @@ sudo python3 setup.py install
 ```
 
 Note that you still need to have installed the dependencies as above.
+
+##Note on using conda
+
+If you are using anaconda or miniconda you should install matplotlib with pip rather than conda. This is because the Tkagg backend seems broken with the conda package (confirmed in windows).
