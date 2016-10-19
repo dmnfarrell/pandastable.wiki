@@ -15,7 +15,7 @@ pt.redraw()
 
 Import a csv file:
 ```
-pt.doImport('test.csv')
+pt.importCSV('test.csv')
 ```
 
 A class for launching a basic table in a frame:
