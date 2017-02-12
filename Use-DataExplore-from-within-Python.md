@@ -1,8 +1,11 @@
-For users who work with DataFrames inside the Python interpreter (or ipython) it may be useful to be able to view them in DataExplore directly. This can be done quite easily by creating an instance of the application and passing your dataframe into it. Note that changing the dataframe in the application will alter it if loaded as shown below so you might want to make a copy of it first.
+For users who work with DataFrames inside the Python interpreter it may be useful to be able to view them in DataExplore directly. This can be done quite easily by creating an instance of the application and passing your dataframe into it. 
+
+This **can only be done with IPython** without blocking console access. Simply launch ipython and then type %gui tk. Note that changing the dataframe in the application will alter it if loaded as shown below so you might want to make a copy of it first.
 
 ## Usage
 
 ```
+%gui tk #ipython magic
 from pandastable.app import DataExplore
 #create the application window
 app = DataExplore()
