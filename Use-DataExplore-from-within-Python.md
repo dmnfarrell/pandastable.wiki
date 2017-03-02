@@ -26,4 +26,8 @@ app.saveProject('mydata.dexpl')
 
 #load a project
 app.loadProject('mydata.dexpl')
+
+#get the current table dataframe from the table model df attribute
+t = app.getCurrentTable() #or t = app.sheets[sheetname]
+df = t.model.df
 ```
