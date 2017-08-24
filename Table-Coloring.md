@@ -4,7 +4,7 @@ Column colors can be set by right clicking in the column header and choosing 'se
 
 ### Code
 
-You can set column colors by setting the key in the `columncolors` dict to a valid hex color code or named html color. 
+You can set column colors by setting the key in the `columncolors` dict to a valid hex color code or named html color. Then just redraw.
 
 ```
 table.columncolors['mycol'] = '#dcf1fc' #color a specific column
