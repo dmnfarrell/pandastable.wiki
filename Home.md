@@ -7,3 +7,7 @@ The main motivation for developing the widget is to provide the core for a stand
 ### Getting started
 
 If you just want to use **DataExplore** follow the [installation](https://github.com/dmnfarrell/pandastable/wiki/Installation) instructions. Then launch the application using the command `dataexplore`. If you have installed the binary in windows just double click the icon.
+
+### API documentation
+
+See http://pandastable.readthedocs.io/en/latest/
