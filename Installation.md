@@ -1,5 +1,13 @@
 **Note for windows users:** there is an [MSI installer](http://dmnfarrell.github.io/pandastable/) for the DataExplore application if all you need is this software. This is recommended for anyone using windows not using the library directly as a widget.
 
+### Snap package
+
+For linux users who just want the dataexplore app using snap might be easiest. This is supported in Ubuntu, Fedora, Solus, Arch and other distributions. Just install snapd with your package manager and then run:
+
+```sudo snap install dataexplore```
+
+### Using pip
+
 On all operating systems installations of Python should include the pip tool. If not use your distributions package manager to install pip first. Then a simple call as follows should install all dependencies:
 
     pip install pandastable
