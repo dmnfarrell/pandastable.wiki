@@ -1,3 +1,5 @@
+## Dataexplore
+
 **Note for windows users:** there is an [MSI installer](http://dmnfarrell.github.io/pandastable/) for the DataExplore application if all you need is this software. This is recommended for anyone using windows not using the library directly as a widget.
 
 ### Snap package
@@ -14,13 +16,13 @@ On all operating systems installations of Python should include the pip tool. If
 
 This might not work well in some cases because matplotlib has library dependencies that users might find confusing. Though it should work ok on recent versions of Ubuntu. Advice for each OS is given below.
 
-### Dependencies
+## Dependencies
 * numpy
 * pandas
 * matplotlib
 * numexpr
 
-### Optional dependencies
+## Optional dependencies
 * statsmodels
 * seaborn (requires scipy)
 
