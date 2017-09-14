@@ -1,6 +1,8 @@
 ## Dataexplore
 
-**Note for windows users:** there is an [MSI installer](http://dmnfarrell.github.io/pandastable/) for the DataExplore application if all you need is this software. This is recommended for anyone using windows not using the library directly as a widget.
+### Windows installer
+
+There is an [MSI installer](http://dmnfarrell.github.io/pandastable/) for the DataExplore application if all you need is this software. This is recommended for anyone using windows not using the library directly as a widget.
 
 ### Snap package
 
@@ -8,7 +10,7 @@ For linux users who just want the dataexplore app using snap might be easiest. T
 
 ```sudo snap install dataexplore```
 
-### Using pip
+## Using pip
 
 On all operating systems installations of Python should include the pip tool. If not use your distributions package manager to install pip first. Then a simple call as follows should install all dependencies:
 
@@ -65,7 +67,7 @@ If using macports:
 
 For using homebrew see [here](http://penandpants.com/2012/02/24/install-python/).
 
-##Using the source distribution file
+## Using the source distribution file
 
 You can download the latest tar.gz file [here](https://github.com/dmnfarrell/pandastable/releases/latest/) and do the following:
 
@@ -77,6 +79,6 @@ sudo python3 setup.py install
 
 Note that you still need to have installed the dependencies as above.
 
-##Note on using conda
+## Note on using conda
 
 If you are using anaconda or miniconda you should install matplotlib with pip rather than conda. This is because the Tkagg backend seems broken with the conda package (confirmed in windows).
