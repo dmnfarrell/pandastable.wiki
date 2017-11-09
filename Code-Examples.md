@@ -44,3 +44,12 @@ app = TestApp()
 #launch the app
 app.mainloop()
 ```
+
+Per column formats are stored in a dictionary called `columnformats`, with sub dictionaries for storing different formats. Currently only one is used for alignment, others may be added.
+To set alignments:
+
+```
+cf = pt.columnformats['alignment']
+#set a column alignment
+cf['label'] = 'w'
+```
