@@ -30,13 +30,17 @@ This might not work well in some cases because matplotlib has library dependenci
 
 ## Linux
 
-Using easy_install or pip should work well but for matplotlib will require more packages such as python headers for compiling the extension. You need the tk8.6-dev package to provide the tkagg backend.
+For all distributions the python tkinter library is needed. It may be present, but if not run:
 
-Otherwise, to use the package manager in Ubuntu/Debian based distributions you can issue the command:
+    sudo apt install python-tk (ubuntu)
+    sudo dnf install python-tkinter (fedora)
+    sudo eopkg install python-tkinter (solus)
 
-    sudo apt-get install python-matplotlib python-numpy
+Using pip should then work ok. matplotlib _may_ require more packages such as python headers for compiling the extension. You might need the tk8.6-dev package to provide the tkagg backend. If you have problems using pip you can use the the package manager. In Ubuntu/Debian based distributions you can issue the command:
 
-You should install pandas with pip as it will provide the most recent version. This will likely be done automatically anyway.
+    sudo apt install python-matplotlib 
+
+You should install with pip as a rule as it will provide the most recent versions of packages. 
 
 _For python 3 installs_
 
