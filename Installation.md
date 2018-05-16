@@ -6,9 +6,13 @@ There is an [MSI installer](http://dmnfarrell.github.io/pandastable/) for the Da
 
 ### Snap package
 
-For linux users who just want the dataexplore app using snap might be easiest. This is supported in Ubuntu, Fedora, Solus, Arch and other distributions. Just install snapd with your package manager and then run:
+For Linux users who just want the dataexplore app using snap might be easiest. This is supported in Ubuntu, Fedora, Solus, Arch and other distributions. Just install snapd with your package manager and then run:
 
 ```sudo snap install dataexplore```
+
+### openSUSE Build Service package
+
+For openSUSE Tumbleweed there are packages available from the openSUSE Build Service (OBS) for DataExplore. For instructions on how to install the Python 2 package see [this download page](https://software.opensuse.org//download.html?project=home%3Afusion809&package=python2-dataexplore), while the Python 3 package can be installed via following the prompts on [this page](https://software.opensuse.org//download.html?project=home%3Afusion809&package=python3-dataexplore). 
 
 ## Using pip
 
